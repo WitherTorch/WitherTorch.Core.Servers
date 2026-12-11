@@ -10,7 +10,7 @@
 		<Authors>WitherTorch 製作組</Authors>
 		<Product>WitherTorch</Product>
 		<Description>WitherTorch 的預設伺服器實現集</Description>
-		<Copyright>Copyright © WitherTorch 製作組 2024</Copyright>
+		<Copyright>Copyright © WitherTorch 製作組 2026</Copyright>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
 		<PackageProjectUrl>https://github.com/WitherTorch/WitherTorch.Core.Servers</PackageProjectUrl>
@@ -40,7 +40,7 @@
 		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 		<PackageReference Include="ProDotNetZip.unofficial.new1271" Version="1.20.0" />
-		<PackageReference Include="System.Text.Json" Version="11.0.1" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<PackageReference Include="YamlDotNet" Version="18.1.1" />
 	</ItemGroup>
 
